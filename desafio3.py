@@ -6,11 +6,10 @@ disponi = input('Qual sua disponibilidade (manha/tarde/noite)? ')
 nivel = input('Qual seu nivel (iniciante/intermediario/avancado)? ')
 
 print('=============================')
-print('Resumo da entrevista')
-print('=============================')
-print(f'Nome: {nome}')
-print(f'Area de atuação: {area}')
-print(f'disponibilidade: {disponi}')
-print(f'Nivel: {nivel}')
-print('=============================')
-print(f'Obrigado {nome} por participar da entrevista, em breve entraremos em contato')
+print(f"""Resumo da entrevista
+Nome: {nome}
+Area de atuação: {area}
+disponibilidade: {disponi}
+Nivel: {nivel} 
+Obrigado: {nome} por participar da entrevista, em breve entraremos em contato
+""")
