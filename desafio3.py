@@ -12,4 +12,4 @@ Area de atuação: {area}
 disponibilidade: {disponi}
 Nivel: {nivel} 
 Obrigado: {nome} por participar da entrevista, em breve entraremos em contato
-""")
+""") #teste de conexão
